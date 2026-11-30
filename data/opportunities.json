@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T17:52:46.364011+00:00",
-  "last_success": "2026-11-23T17:52:46.364011+00:00",
+  "generated_at": "2026-11-30T18:55:15.767619+00:00",
+  "last_success": "2026-11-30T18:55:15.767619+00:00",
   "collection_state": "partial",
   "automation_active": true,
   "sources": [
@@ -8,78 +8,78 @@
       "id": "unesco-jobs",
       "name": "UNESCO — offres d’emploi et missions",
       "ok": true,
-      "count": 12,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "count": 9,
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "unesco-internships",
       "name": "UNESCO — stages",
       "ok": true,
       "count": 1,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "unicef",
       "name": "UNICEF",
       "ok": false,
       "error": "UNICEF listing format unavailable",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "euraxess",
       "name": "EURAXESS",
       "ok": true,
-      "count": 7,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "count": 8,
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "worcester",
       "name": "Université de Worcester",
       "ok": true,
       "count": 0,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "surrey",
       "name": "Université de Surrey",
       "ok": true,
-      "count": 27,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "count": 21,
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "bath",
       "name": "Université de Bath",
       "ok": true,
-      "count": 18,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "count": 16,
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "southampton",
       "name": "Université de Southampton",
       "ok": true,
-      "count": 26,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "count": 25,
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "york",
       "name": "Université de York",
       "ok": true,
-      "count": 9,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "count": 17,
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "kent",
       "name": "Université du Kent",
       "ok": true,
-      "count": 4,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "count": 3,
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     },
     {
       "id": "aston",
       "name": "Université Aston",
       "ok": true,
-      "count": 11,
-      "checked_at": "2026-11-23T17:52:46.364011+00:00"
+      "count": 9,
+      "checked_at": "2026-11-30T18:55:15.767619+00:00"
     }
   ],
   "items": [
@@ -96,7 +96,7 @@
       "url": "https://careers.unesco.org/job/Dakar-Consultant-Development-of-a-Guide-for-the-Planning-of-Curriculum-Transformation/1366810057/",
       "source_id": "unesco-jobs",
       "source": "UNESCO — offres d’emploi et missions",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "expired"
     },
@@ -1133,7 +1133,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=AS14067",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "expired"
     },
@@ -1405,7 +1405,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3546926",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "expired"
     },
@@ -1456,7 +1456,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3547226",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "expired"
     },
@@ -1473,7 +1473,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3547326",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "expired"
     },
@@ -1490,7 +1490,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3547026",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "expired"
     },
@@ -3056,7 +3056,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-09T15:54:31.087571+00:00",
       "origin": "listing",
-      "status": "withdrawn"
+      "status": "expired"
     },
     {
       "id": "c2c7aa258ee953d7",
@@ -3073,7 +3073,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-09T15:54:31.087571+00:00",
       "origin": "listing",
-      "status": "withdrawn"
+      "status": "expired"
     },
     {
       "id": "465f386c63088643",
@@ -3090,7 +3090,7 @@
       "source": "Université Aston",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "8b53d7ce54f718b8",
@@ -3107,7 +3107,7 @@
       "source": "UNESCO — offres d’emploi et missions",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "467619c70ac8f523",
@@ -3124,7 +3124,7 @@
       "source": "UNESCO — offres d’emploi et missions",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "263c0469ee016a4d",
@@ -3141,7 +3141,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "58b8845d5e9c131b",
@@ -3158,7 +3158,7 @@
       "source": "UNICEF",
       "checked_at": "2026-11-09T15:54:31.087571+00:00",
       "origin": "listing",
-      "status": "unverified"
+      "status": "expired"
     },
     {
       "id": "9a378f791919df71",
@@ -3175,7 +3175,7 @@
       "source": "UNICEF",
       "checked_at": "2026-11-09T15:54:31.087571+00:00",
       "origin": "listing",
-      "status": "unverified"
+      "status": "expired"
     },
     {
       "id": "9c410692eb1e7fa7",
@@ -3192,7 +3192,7 @@
       "source": "Université de York",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "8d4693eea931acf0",
@@ -3209,7 +3209,7 @@
       "source": "Université de York",
       "checked_at": "2026-11-09T15:54:31.087571+00:00",
       "origin": "listing",
-      "status": "withdrawn"
+      "status": "expired"
     },
     {
       "id": "f4325bc8f849f108",
@@ -3226,7 +3226,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "c11e7945fcc26a8d",
@@ -3243,7 +3243,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "c66131b3207f026a",
@@ -3260,7 +3260,7 @@
       "source": "Université de Southampton",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "1ae757ad3299b1b7",
@@ -3277,7 +3277,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "f858c11ef838c5c9",
@@ -3294,7 +3294,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-09T15:54:31.087571+00:00",
       "origin": "listing",
-      "status": "withdrawn"
+      "status": "expired"
     },
     {
       "id": "28d29db90bed6dea",
@@ -3311,7 +3311,7 @@
       "source": "Université de York",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "82c6e5cdaa007927",
@@ -3328,7 +3328,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "fefadadf0bfd998d",
@@ -3345,7 +3345,7 @@
       "source": "UNESCO — offres d’emploi et missions",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "b2f07232cf780f1f",
@@ -3362,7 +3362,7 @@
       "source": "Université du Kent",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "559468a5ec57c334",
@@ -3379,7 +3379,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-16T15:29:37.761964+00:00",
       "origin": "listing",
-      "status": "withdrawn"
+      "status": "expired"
     },
     {
       "id": "9bd552c7850315fb",
@@ -3396,7 +3396,7 @@
       "source": "Université Aston",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "23b538a48ccf9061",
@@ -3413,7 +3413,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "4a5c24af10d36cca",
@@ -3430,7 +3430,7 @@
       "source": "Université de Southampton",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "8895b1e45d2406f4",
@@ -3447,7 +3447,7 @@
       "source": "Université de Southampton",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "b0e2836e256d5740",
@@ -3464,7 +3464,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "64657404ebcda78c",
@@ -3481,7 +3481,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-02T15:28:22.760692+00:00",
       "origin": "listing",
-      "status": "withdrawn"
+      "status": "expired"
     },
     {
       "id": "bc9e72d5c9884d9f",
@@ -3498,7 +3498,7 @@
       "source": "Université de Bath",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "529be72c444f55fb",
@@ -3515,7 +3515,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-02T15:28:22.760692+00:00",
       "origin": "listing",
-      "status": "withdrawn"
+      "status": "expired"
     },
     {
       "id": "94e851f83d186b15",
@@ -3532,7 +3532,7 @@
       "source": "Université de Bath",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "e54eee59780eceab",
@@ -3549,7 +3549,7 @@
       "source": "UNESCO — offres d’emploi et missions",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "42bf165bbe3ef19f",
@@ -3566,7 +3566,7 @@
       "source": "UNESCO — offres d’emploi et missions",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "7faa4891be9d3142",
@@ -3583,7 +3583,7 @@
       "source": "UNESCO — offres d’emploi et missions",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "99d024981f7b3e67",
@@ -3600,7 +3600,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "91a8fa438b2d569f",
@@ -3617,7 +3617,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "711fa4a2b407cada",
@@ -3634,7 +3634,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "aed8153babe76785",
@@ -3651,7 +3651,7 @@
       "source": "Université de Bath",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "e4aecc01f5d85fd9",
@@ -3668,7 +3668,7 @@
       "source": "Université de Bath",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "6a37e88fbf618120",
@@ -3685,7 +3685,7 @@
       "source": "Université de Surrey",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "8ed4eff451cbb279",
@@ -3700,7 +3700,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=CC14081",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3717,7 +3717,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=KD14072",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3734,7 +3734,7 @@
       "url": "https://jobs.kent.ac.uk/rss/click.aspx?ref=EMP-015-26",
       "source_id": "kent",
       "source": "Université du Kent",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3751,7 +3751,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=042026-R",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3768,7 +3768,7 @@
       "url": "https://careers.unesco.org/job/Baghdad-National-Consultant-Senior-Software-Engineer-to-Operating%2C-Maintaining%2C-Training-and-further-Devel/1378237357/",
       "source_id": "unesco-jobs",
       "source": "UNESCO — offres d’emploi et missions",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3804,7 +3804,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "withdrawn"
     },
     {
       "id": "d9647496432e5800",
@@ -3819,7 +3819,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=049426",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3836,7 +3836,7 @@
       "url": "https://careers.unesco.org/job/Dakar-Recrutement-d'un_e-Consultant%28e%29-internationale%28e%29-expert_e-Genre-et-Ressources-%C3%A9ducatives_/1377148057/",
       "source_id": "unesco-jobs",
       "source": "UNESCO — offres d’emploi et missions",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3853,7 +3853,7 @@
       "url": "https://jobs.aston.ac.uk/rss/click.aspx?ref=1829-26",
       "source_id": "aston",
       "source": "Université Aston",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3870,7 +3870,24 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3553626LL",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "efeb897bfb5dc047",
+      "title": "Research Fellow in Additive Semiconductor Device Fabrication (057926)",
+      "organization": "Université de Surrey",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-11-30",
+      "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=057926",
+      "source_id": "surrey",
+      "source": "Université de Surrey",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3887,7 +3904,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3550226VB",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3904,7 +3921,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3549526BA",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3921,7 +3938,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=051026",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -3994,6 +4011,23 @@
       "status": "withdrawn"
     },
     {
+      "id": "a3404ce96345f281",
+      "title": "Student Placements & Employability Coordinator (056926)",
+      "organization": "Université de Surrey",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-11-30",
+      "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=056926",
+      "source_id": "surrey",
+      "source": "Université de Surrey",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
       "id": "3f676ac8aa358606",
       "title": "Student Wellbeing Case Manager (1224-26)",
       "organization": "Université Aston",
@@ -4006,7 +4040,7 @@
       "url": "https://jobs.aston.ac.uk/rss/click.aspx?ref=1224-26",
       "source_id": "aston",
       "source": "Université Aston",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4025,7 +4059,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "withdrawn"
     },
     {
       "id": "d58eadb85f00051b",
@@ -4040,7 +4074,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=CC14098",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4057,7 +4091,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=056226",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4074,7 +4108,7 @@
       "url": "https://jobs.kent.ac.uk/rss/click.aspx?ref=EMP-017-26",
       "source_id": "kent",
       "source": "Université du Kent",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4091,7 +4125,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=054926",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4130,6 +4164,23 @@
       "status": "withdrawn"
     },
     {
+      "id": "bcbabbc7f097d415",
+      "title": "Consultant.e en analyse des politiques éducatives",
+      "organization": "UNESCO",
+      "location": "Dakar, Senegal",
+      "country": "Senegal",
+      "contract": "Consultant Contract",
+      "grade": "Level 1 - Junior",
+      "category": "consultance",
+      "deadline": "2026-12-02",
+      "url": "https://careers.unesco.org/job/Dakar-Consultant_e-en-analyse-des-politiques-%C3%A9ducatives/1378394257/",
+      "source_id": "unesco-jobs",
+      "source": "UNESCO — offres d’emploi et missions",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
       "id": "c1c75d6e7915cba8",
       "title": "Lecturer in Bioveterinary Sciences (056126)",
       "organization": "Université de Surrey",
@@ -4142,7 +4193,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=056126",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4159,7 +4210,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3556326LG",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4176,7 +4227,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3555526LG",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4193,7 +4244,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3556826LG",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4227,7 +4278,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3547126AF",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4244,13 +4295,13 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=CC14111",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
     {
-      "id": "a3404ce96345f281",
-      "title": "Student Placements & Employability Coordinator (056926)",
+      "id": "44a6fcb612285aaf",
+      "title": "Student Mental Health Practitioner (052126-R)",
       "organization": "Université de Surrey",
       "location": "Lieu à vérifier sur la source",
       "country": "À vérifier sur la source",
@@ -4258,10 +4309,10 @@
       "grade": "",
       "category": "emploi",
       "deadline": "2026-12-03",
-      "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=056926",
+      "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=052126-R",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4278,7 +4329,7 @@
       "url": "https://jobs.aston.ac.uk/rss/click.aspx?ref=1775-26",
       "source_id": "aston",
       "source": "Université Aston",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4312,7 +4363,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=SB14077",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4329,7 +4380,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=SS14110",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4346,7 +4397,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3547626AF",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4363,7 +4414,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3558226LG",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4380,7 +4431,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3547526BT",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4397,7 +4448,7 @@
       "url": "https://jobs.york.ac.uk/vacancy/eu-research-coordinator-622171.html",
       "source_id": "york",
       "source": "Université de York",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4431,7 +4482,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=054326",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4448,7 +4499,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=SS13993",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4467,7 +4518,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "withdrawn"
     },
     {
       "id": "a3d72e319ef37918",
@@ -4484,7 +4535,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "withdrawn"
     },
     {
       "id": "31cf78f41a6a080d",
@@ -4501,7 +4552,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "withdrawn"
     },
     {
       "id": "045e45bd9dc9e3bf",
@@ -4518,7 +4569,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "withdrawn"
     },
     {
       "id": "a1b29f601b1af1e8",
@@ -4533,7 +4584,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=ED13732R",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4550,7 +4601,24 @@
       "url": "https://jobs.york.ac.uk/vacancy/lecturer-in-public-health-nutrition-maternity-cover-622286.html",
       "source_id": "york",
       "source": "Université de York",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "c109292e2ab5567b",
+      "title": "Research Associate in Atmospheric Dynamics (SB14116)",
+      "organization": "Université de Bath",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-07",
+      "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=SB14116",
+      "source_id": "bath",
+      "source": "Université de Bath",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4567,7 +4635,24 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3550026FP",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "571ca77e5848b5f6",
+      "title": "Associate Lecturer 15544",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-08",
+      "url": "https://jobs.york.ac.uk/vacancy/associate-lecturer-623689.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4584,13 +4669,30 @@
       "url": "https://jobs.york.ac.uk/vacancy/associate-lecturer-in-creative-digital-business-623530.html",
       "source_id": "york",
       "source": "Université de York",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "c44e00cf72272a96",
+      "title": "Postdoctoral Research Associate 15531",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-08",
+      "url": "https://jobs.york.ac.uk/vacancy/postdoctoral-research-associate-623502.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
     {
       "id": "a59695b9a2b84efd",
-      "title": "Research Assistent (057326)",
+      "title": "Research Assistant (057326)",
       "organization": "Université de Surrey",
       "location": "Lieu à vérifier sur la source",
       "country": "À vérifier sur la source",
@@ -4601,7 +4703,41 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=057326",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "75ff72e526f42bcf",
+      "title": "Associate Project Officer (Education)",
+      "organization": "UNESCO",
+      "location": "Paris, France",
+      "country": "France",
+      "contract": "Professional",
+      "grade": "P-2",
+      "category": "emploi",
+      "deadline": "2026-12-09",
+      "url": "https://careers.unesco.org/job/Paris-Associate-Project-Officer-%28Education%29/1378403557/",
+      "source_id": "unesco-jobs",
+      "source": "UNESCO — offres d’emploi et missions",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "5dbf295ff62a17f2",
+      "title": "Research Associate 15507",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-09",
+      "url": "https://jobs.york.ac.uk/vacancy/research-associate-623068.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4618,7 +4754,7 @@
       "url": "https://jobs.york.ac.uk/vacancy/research-associate-in-immunology-621197.html",
       "source_id": "york",
       "source": "Université de York",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4635,7 +4771,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=SS14093",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4652,7 +4788,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3545826BJ",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4669,7 +4805,24 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3551126HN",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "223dd661ff430c33",
+      "title": "Student Administrator, Student Data Services 15524",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-09",
+      "url": "https://jobs.york.ac.uk/vacancy/student-administrator-student-data-services-623344.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4703,7 +4856,7 @@
       "url": "https://careers.unesco.org/job/Trieste-Head-of-Section-Senior-Research-Scientist-%28Earth-System-Physics%29/1377174757/",
       "source_id": "unesco-jobs",
       "source": "UNESCO — offres d’emploi et missions",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4720,7 +4873,7 @@
       "url": "https://careers.unesco.org/job/New-Delhi-Programme-Specialist-%28Education%29/1377184157/",
       "source_id": "unesco-jobs",
       "source": "UNESCO — offres d’emploi et missions",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4737,7 +4890,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=055626",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4754,7 +4907,41 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=ED14082",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "e79d982bfbaa7dd5",
+      "title": "Student Services Administrator 15554",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-11",
+      "url": "https://jobs.york.ac.uk/vacancy/student-services-administrator-623808.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "84c234f574c00409",
+      "title": "Student Services Coordinator (Applicant Experience) 15502",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-11",
+      "url": "https://jobs.york.ac.uk/vacancy/student-services-coordinator-applicant-experience-622980.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4771,7 +4958,41 @@
       "url": "https://jobs.aston.ac.uk/rss/click.aspx?ref=2035-26",
       "source_id": "aston",
       "source": "Université Aston",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "39a691faf3ad9e90",
+      "title": "Associate Lecturer 15563",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-13",
+      "url": "https://jobs.york.ac.uk/vacancy/associate-lecturer-623931.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "ceb6e7556e9cbbd6",
+      "title": "Consultant - Education",
+      "organization": "UNESCO",
+      "location": "Bangkok, Thailand",
+      "country": "Thailand",
+      "contract": "Consultant Contract",
+      "grade": "Level 1 - Junior",
+      "category": "consultance",
+      "deadline": "2026-12-13",
+      "url": "https://careers.unesco.org/job/Bangkok-Consultant-Education/1378750557/",
+      "source_id": "unesco-jobs",
+      "source": "UNESCO — offres d’emploi et missions",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4788,7 +5009,7 @@
       "url": "https://jobs.aston.ac.uk/rss/click.aspx?ref=1847-26",
       "source_id": "aston",
       "source": "Université Aston",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4805,13 +5026,13 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=CC14064",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
     {
       "id": "afea205db984ec53",
-      "title": "Professor (1773-26)",
+      "title": "Professor of Civil Engineering (1773-26)",
       "organization": "Université Aston",
       "location": "Lieu à vérifier sur la source",
       "country": "À vérifier sur la source",
@@ -4822,7 +5043,7 @@
       "url": "https://jobs.aston.ac.uk/rss/click.aspx?ref=1773-26",
       "source_id": "aston",
       "source": "Université Aston",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4839,7 +5060,7 @@
       "url": "https://jobs.aston.ac.uk/rss/click.aspx?ref=1777-26",
       "source_id": "aston",
       "source": "Université Aston",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4856,7 +5077,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3550726LG",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4876,6 +5097,23 @@
       "checked_at": "2026-11-09T15:54:31.087571+00:00",
       "origin": "listing",
       "status": "withdrawn"
+    },
+    {
+      "id": "f016758ef4b440c6",
+      "title": "Postdoctoral Research Associate 15545",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-15",
+      "url": "https://jobs.york.ac.uk/vacancy/postdoctoral-research-associate-623746.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
     },
     {
       "id": "6a494d53d14df3ac",
@@ -4907,7 +5145,24 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3555126WR",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "716f41c895836778",
+      "title": "FEUP - Research Grant - H2SYMBIOTIC-THERMAL HYDROLYSIS-BOLS-FEUP-26-105",
+      "organization": "FEUP",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-16",
+      "url": "https://euraxess.ec.europa.eu/jobs/483938",
+      "source_id": "euraxess",
+      "source": "EURAXESS",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4924,7 +5179,41 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=SS14044",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "15f41209b86f47e7",
+      "title": "Postdoctoral Research Fellow (058226)",
+      "organization": "Université de Surrey",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-16",
+      "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=058226",
+      "source_id": "surrey",
+      "source": "Université de Surrey",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "512a2e9284ff80eb",
+      "title": "RESEARCH FELLOWSHIP (m/f) - Ref. IBMC_BI_NcBio_1811_2026",
+      "organization": "IBMC",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-16",
+      "url": "https://euraxess.ec.europa.eu/jobs/483937",
+      "source_id": "euraxess",
+      "source": "EURAXESS",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4941,7 +5230,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3556226DA",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4958,7 +5247,58 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3550926HN",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "6c8140816699a804",
+      "title": "Research Scholarship_CirculaTIS _BI_SP3.1",
+      "organization": "Universidade Católica Portuguesa - Porto",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-16",
+      "url": "https://euraxess.ec.europa.eu/jobs/483930",
+      "source_id": "euraxess",
+      "source": "EURAXESS",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "f3b5f7ba3b86ce08",
+      "title": "Research Scholarship_CirculaTIS_BI_SP3.3",
+      "organization": "Universidade Católica Portuguesa - Porto",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-16",
+      "url": "https://euraxess.ec.europa.eu/jobs/483935",
+      "source_id": "euraxess",
+      "source": "EURAXESS",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "28d5d2f8d09a1296",
+      "title": "Call for Research Initiation Grant | 1255520 | Wood.Pro-2.0",
+      "organization": "Universidade de Coimbra",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-17",
+      "url": "https://euraxess.ec.europa.eu/jobs/483936",
+      "source_id": "euraxess",
+      "source": "EURAXESS",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4975,7 +5315,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=057026",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -4992,7 +5332,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=056426",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5009,7 +5349,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=056326",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5026,7 +5366,7 @@
       "url": "https://jobs.kent.ac.uk/rss/click.aspx?ref=SNS-101-26",
       "source_id": "kent",
       "source": "Université du Kent",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5043,7 +5383,7 @@
       "url": "https://jobs.york.ac.uk/vacancy/research-associate-in-the-comparative-archaeology-of-premodern-economies-621895.html",
       "source_id": "york",
       "source": "Université de York",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5060,7 +5400,7 @@
       "url": "https://jobs.york.ac.uk/vacancy/nihr-clinical-lecturer-in-infection-622610.html",
       "source_id": "york",
       "source": "Université de York",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5077,7 +5417,7 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=055826",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5094,7 +5434,75 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=055726",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "8ec87f59e681c748",
+      "title": "Lecturer B / Senior Lecturer in Animal Health and Life Sciences (057826)",
+      "organization": "Université de Surrey",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-22",
+      "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=057826",
+      "source_id": "surrey",
+      "source": "Université de Surrey",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "096ca518c6f1c532",
+      "title": "Lecturer in Advanced Clinical Practice (Teaching and Scholarship) 15557",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-22",
+      "url": "https://jobs.york.ac.uk/vacancy/lecturer-in-advanced-clinical-practice-teaching-and-scholarship-623871.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "18327ce743e952fc",
+      "title": "Postdoctoral Researcher",
+      "organization": "Université côte d'azur",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-29",
+      "url": "https://euraxess.ec.europa.eu/jobs/483933",
+      "source_id": "euraxess",
+      "source": "EURAXESS",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "528e32db729df030",
+      "title": "Assistant Professor (Junior researcher) Department of Biological Chemistry and Bioimaging, Faculty of Chemistry, Wrocław University of Science and Technology",
+      "organization": "WROCŁAW UNIVERSITY OF ENVIRONMENTAL AND LIFE SCIENCES",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-30",
+      "url": "https://euraxess.ec.europa.eu/jobs/483927",
+      "source_id": "euraxess",
+      "source": "EURAXESS",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5111,7 +5519,24 @@
       "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Education-Sector/1347773857/",
       "source_id": "unesco-internships",
       "source": "UNESCO — stages",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "2aa3abbecc3d32b6",
+      "title": "Research Fellow (3559426PJ)",
+      "organization": "Université de Southampton",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2026-12-31",
+      "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3559426PJ",
+      "source_id": "southampton",
+      "source": "Université de Southampton",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5128,7 +5553,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3557626WF",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5145,7 +5570,58 @@
       "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=056726",
       "source_id": "surrey",
       "source": "Université de Surrey",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "bad2fc0199d256b5",
+      "title": "Research Fellow in Quantum Electronic Structure Theory (3559026EB)",
+      "organization": "Université de Southampton",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2027-01-03",
+      "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3559026EB",
+      "source_id": "southampton",
+      "source": "Université de Southampton",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "00165ae28962cc49",
+      "title": "Associate Lecturer 15432",
+      "organization": "Université de York",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2027-01-04",
+      "url": "https://jobs.york.ac.uk/vacancy/associate-lecturer-621405.html",
+      "source_id": "york",
+      "source": "Université de York",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "9778b0d1fe986e3e",
+      "title": "Research Fellow in Applied Cryptography and Trusted Computing (058426)",
+      "organization": "Université de Surrey",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2027-01-04",
+      "url": "https://jobs.surrey.ac.uk/rss/click.aspx?ref=058426",
+      "source_id": "surrey",
+      "source": "Université de Surrey",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5162,7 +5638,7 @@
       "url": "https://jobs.soton.ac.uk/rss/click.aspx?ref=3470226BJ-R",
       "source_id": "southampton",
       "source": "Université de Southampton",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5179,7 +5655,7 @@
       "url": "https://jobs.aston.ac.uk/rss/click.aspx?ref=0314-26A",
       "source_id": "aston",
       "source": "Université Aston",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5196,7 +5672,24 @@
       "url": "https://jobs.york.ac.uk/vacancy/psychology-in-education-technician-623306.html",
       "source_id": "york",
       "source": "Université de York",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "16707af6617f1adc",
+      "title": "Assistant Professor in the field of mathematical analysis, functional analysis, or dynamical systems",
+      "organization": "University of Warsaw: Faculty of Mathematics, Informatics and Mechanics",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2027-01-10",
+      "url": "https://euraxess.ec.europa.eu/jobs/483926",
+      "source_id": "euraxess",
+      "source": "EURAXESS",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5213,7 +5706,24 @@
       "url": "https://jobs.aston.ac.uk/rss/click.aspx?ref=1902-26",
       "source_id": "aston",
       "source": "Université Aston",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
+      "origin": "listing",
+      "status": "active"
+    },
+    {
+      "id": "949a845e38509cc5",
+      "title": "Research Associate (SS14092)",
+      "organization": "Université de Bath",
+      "location": "Lieu à vérifier sur la source",
+      "country": "À vérifier sur la source",
+      "contract": "À préciser sur la source",
+      "grade": "",
+      "category": "emploi",
+      "deadline": "2027-01-11",
+      "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=SS14092",
+      "source_id": "bath",
+      "source": "Université de Bath",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5230,7 +5740,7 @@
       "url": "https://www.bath.ac.uk/jobs/rss/click.aspx?ref=SS14075",
       "source_id": "bath",
       "source": "Université de Bath",
-      "checked_at": "2026-11-23T17:52:46.364011+00:00",
+      "checked_at": "2026-11-30T18:55:15.767619+00:00",
       "origin": "listing",
       "status": "active"
     },
@@ -5249,7 +5759,7 @@
       "source": "EURAXESS",
       "checked_at": "2026-11-23T17:52:46.364011+00:00",
       "origin": "listing",
-      "status": "active"
+      "status": "withdrawn"
     }
   ]
 }
